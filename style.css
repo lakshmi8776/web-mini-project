@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #171717;
+    padding: 80px 0;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #d4af37;
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-top: 15px;
+}
+
+.accent {
+    color: #d4af37;
+}
+
+.role {
+    color: #d4af37;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.description {
+    color: #cccccc;
+    margin-top: 20px;
+    max-width: 550px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-gold {
+    background-color: #d4af37;
+    color: black;
+}
+
+.btn-outline {
+    border: 1px solid #d4af37;
+    color: #d4af37;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Social Links */
+.socials {
+    display: flex;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.socials a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+.socials a:hover {
+    color: #d4af37;
+}
+
+/* Profile Image */
+.profile img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #d4af37;
+}
+
+/* Highlights */
+.section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #202020;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #333333;
+}
+
+.icon-circle {
+    font-size: 25px;
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #bbbbbb;
+    margin-top: 8px;
+}
+
+.project-text {
+    color: #cccccc;
+}
+
+footer {
+    background-color: #171717;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .hero-inner {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .profile img {
+        width: 220px;
+        height: 250px;
+    }
+
+    .buttons,
+    .socials {
+        justify-content: center;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
